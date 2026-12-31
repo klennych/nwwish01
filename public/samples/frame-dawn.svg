@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040714"/>
+      <stop offset="50%" stop-color="#0D1942"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.42" r="0.42">
+      <stop offset="0%" stop-color="#F6E6B4" stop-opacity="0.85"/>
+      <stop offset="38%" stop-color="#D4AF37" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="420" r="340" fill="url(#sun)"/>
+  <circle cx="400" cy="420" r="140" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1.2"/>
+  <circle cx="400" cy="420" r="210" stroke="#F6E6B4" stroke-opacity="0.16" stroke-dasharray="4 10" stroke-width="1"/>
+  <path d="M120 720 Q400 610 680 720" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1.5" fill="none"/>
+  <circle cx="190" cy="210" r="2.2" fill="#F6E6B4" opacity="0.8"/>
+  <circle cx="610" cy="180" r="1.8" fill="#F6E6B4" opacity="0.7"/>
+  <circle cx="530" cy="280" r="2.5" fill="#D4AF37" opacity="0.9"/>
+  <circle cx="260" cy="310" r="1.5" fill="#FFFFFF" opacity="0.6"/>
+  <text x="400" y="830" text-anchor="middle" fill="#F6E6B4" font-family="Georgia, serif" font-size="22" letter-spacing="6" opacity="0.85">SAMPLE MEMORY FRAME</text>
+  <text x="400" y="868" text-anchor="middle" fill="#9AA8C7" font-family="sans-serif" font-size="14" letter-spacing="3" opacity="0.7">UPLOAD YOUR PHOTO IN ADMIN</text>
+</svg>

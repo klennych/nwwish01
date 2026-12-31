@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="twi" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040714"/>
+      <stop offset="55%" stop-color="#172A6B"/>
+      <stop offset="100%" stop-color="#070B1E"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.45" r="0.38">
+      <stop offset="0%" stop-color="#F6E6B4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#twi)"/>
+  <circle cx="400" cy="440" r="280" fill="url(#halo)"/>
+  <path d="M400 220 L414 385 L580 400 L414 415 L400 580 L386 415 L220 400 L386 385 Z" fill="#F6E6B4" fill-opacity="0.45"/>
+  <circle cx="400" cy="400" r="18" fill="#F6E6B4"/>
+  <circle cx="400" cy="400" r="175" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="400" y="830" text-anchor="middle" fill="#F6E6B4" font-family="Georgia, serif" font-size="22" letter-spacing="6" opacity="0.85">SAMPLE TWILIGHT FRAME</text>
+  <text x="400" y="868" text-anchor="middle" fill="#9AA8C7" font-family="sans-serif" font-size="14" letter-spacing="3" opacity="0.7">DECEMBER ARCHIVE PLACEHOLDER</text>
+</svg>

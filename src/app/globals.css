@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="midnight-gold"] {
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-cinzel: "Cinzel", "Palatino Linotype", Georgia, serif;
+  --font-handwritten: "Caveat", "Segoe Script", "Bradley Hand", cursive;
+  --bg-void: #030612;
+  --bg-midnight: #070d24;
+  --bg-royal: #13255e;
+  --accent-gold: #d4af37;
+  --accent-gold-bright: #f6e6b4;
+  --accent-gold-deep: #9c7920;
+  --text-primary: #f6f2e8;
+  --text-muted: #9aa8c7;
+  --glass-bg: rgba(5, 10, 28, 0.84);
+  --glass-border: rgba(212, 175, 55, 0.28);
+}
+
+[data-theme="royal-sapphire"] {
+  --bg-void: #020817;
+  --bg-midnight: #091536;
+  --bg-royal: #1d3b94;
+  --accent-gold: #e5c158;
+  --accent-gold-bright: #fef3c7;
+  --accent-gold-deep: #a17c1c;
+  --text-primary: #f8fafc;
+  --text-muted: #a5b4fc;
+  --glass-bg: rgba(6, 15, 42, 0.86);
+  --glass-border: rgba(165, 180, 252, 0.28);
+}
+
+[data-theme="obsidian-champagne"] {
+  --bg-void: #020205;
+  --bg-midnight: #0b0d14;
+  --bg-royal: #1a2035;
+  --accent-gold: #e3c888;
+  --accent-gold-bright: #fbf1d6;
+  --accent-gold-deep: #8f7438;
+  --text-primary: #faf7f0;
+  --text-muted: #a1a1aa;
+  --glass-bg: rgba(8, 10, 18, 0.86);
+  --glass-border: rgba(227, 200, 136, 0.26);
+}
+
+html,
+body {
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.font-display {
+  font-family: var(--font-cinzel), Georgia, serif;
+}
+
+.font-poetic {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-handwritten {
+  font-family: var(--font-handwritten), cursive;
+}
+
+.font-romantic {
+  font-family: "Great Vibes", var(--font-handwritten), cursive;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(
+    125deg,
+    #fff4d2 0%,
+    #f3d574 28%,
+    #d4af37 58%,
+    #f6e6b4 82%,
+    #b68c22 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glow-subtle {
+  text-shadow: 0 0 18px rgba(212, 175, 55, 0.22);
+}
+
+.glow-radiant {
+  text-shadow: 0 0 28px rgba(246, 230, 180, 0.35), 0 0 60px rgba(212, 175, 55, 0.2);
+}
+
+.glow-intense {
+  text-shadow: 0 0 36px rgba(246, 230, 180, 0.55), 0 0 90px rgba(212, 175, 55, 0.35);
+}
+
+.cinematic-glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(26px) saturate(135%);
+  -webkit-backdrop-filter: blur(26px) saturate(135%);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.68), inset 0 1px 0 rgba(255, 245, 214, 0.1);
+}
+
+.gold-hairline {
+  border-color: var(--glass-border);
+}
+
+@keyframes cloudDriftSlow {
+  0% {
+    transform: translate3d(-6%, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(6%, -1.5%, 0) scale(1.05);
+  }
+  100% {
+    transform: translate3d(-6%, 0, 0) scale(1);
+  }
+}
+
+.animate-cloud-slow {
+  animation: cloudDriftSlow 38s ease-in-out infinite;
+}
+
+.animate-cloud-reverse {
+  animation: cloudDriftSlow 48s ease-in-out infinite reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cloud-slow,
+  .animate-cloud-reverse {
+    animation: none !important;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(3, 6, 18, 0.9);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.48);
+}

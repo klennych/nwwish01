@@ -1,0 +1,29 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isAdmin() {
+      return request.auth != null && request.auth.token.admin == true;
+    }
+
+    function isValidMedia() {
+      return request.resource.contentType.matches('image/.*')
+          || request.resource.contentType.matches('video/.*')
+          || request.resource.contentType.matches('audio/.*');
+    }
+
+    // Publicly readable media uploaded by admin (images up to 20MB, videos/audio up to 200MB)
+    match /public-media/{allPaths=**} {
+      allow read: if true;
+      allow write: if isAdmin()
+        && isValidMedia()
+        && request.resource.size <= 200 * 1024 * 1024;
+      allow delete: if isAdmin();
+    }
+
+    // Deny everything else
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

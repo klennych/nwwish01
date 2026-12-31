@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0%" stop-color="#172A6B"/>
+      <stop offset="100%" stop-color="#030612"/>
+    </radialGradient>
+    <linearGradient id="lantern" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#D46B22"/>
+      <stop offset="60%" stop-color="#F7B74B"/>
+      <stop offset="100%" stop-color="#FFF5D4"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.52" r="0.45">
+      <stop offset="0%" stop-color="#FFE69D" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <circle cx="64" cy="64" r="54" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="2"/>
+  <circle cx="64" cy="66" r="46" fill="url(#halo)"/>
+  <path d="M44 36 Q64 28 84 36 L88 64 L78 88 Q64 92 50 88 L40 64 Z" fill="url(#lantern)" stroke="#FFF2C6" stroke-width="1.5"/>
+  <circle cx="64" cy="80" r="6" fill="#FFFDF2"/>
+  <path d="M96 24 L98 31 L105 33 L98 35 L96 42 L94 35 L87 33 L94 31 Z" fill="#F6E6B4"/>
+</svg>

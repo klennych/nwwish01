@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="900" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02030A"/>
+      <stop offset="55%" stop-color="#101B46"/>
+      <stop offset="100%" stop-color="#040714"/>
+    </linearGradient>
+    <radialGradient id="burst1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="35%" stop-color="#F3D574" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#fbg)"/>
+  <circle cx="450" cy="240" r="190" fill="url(#burst1)" opacity="0.55"/>
+  <g stroke="#F6E6B4" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+    <line x1="450" y1="240" x2="450" y2="120"/>
+    <line x1="450" y1="240" x2="545" y2="155"/>
+    <line x1="450" y1="240" x2="575" y2="240"/>
+    <line x1="450" y1="240" x2="540" y2="325"/>
+    <line x1="450" y1="240" x2="450" y2="355"/>
+    <line x1="450" y1="240" x2="360" y2="325"/>
+    <line x1="450" y1="240" x2="325" y2="240"/>
+    <line x1="450" y1="240" x2="355" y2="155"/>
+  </g>
+  <circle cx="220" cy="180" r="95" fill="url(#burst1)" opacity="0.35"/>
+  <circle cx="690" cy="170" r="105" fill="url(#burst1)" opacity="0.38"/>
+  <text x="450" y="455" text-anchor="middle" fill="#F6E6B4" font-family="Georgia, serif" font-size="56" letter-spacing="10">2027</text>
+  <text x="450" y="545" text-anchor="middle" fill="#F6E6B4" font-family="Georgia, serif" font-size="20" letter-spacing="5" opacity="0.88">MAKING THIS YEAR UNFORGETTABLE</text>
+</svg>

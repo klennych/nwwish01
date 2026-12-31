@@ -1,2 +1,18 @@
-# Auto detect text files and perform LF normalization
+# Auto-normalize line endings for text files
 * text=auto
+
+# Store binary media assets as normal Git files (compatible with Vercel without Git LFS)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.mp4 binary
+*.mov binary
+*.mp3 binary
+*.wav binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
